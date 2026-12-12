@@ -320,12 +320,6 @@ Open the application in your browser to access NutriShare.
 - Support transparent management through role-based dashboards.
 - Contribute towards reducing food waste and supporting communities.
 
-## 🚀 Future Improvements
-
-- 📍 Location-Based Matching
-- 🔔 Real-Time Notifications
-
-
 ## 🌍 About the Project
 
 NutriShare demonstrates the development of a full-stack web application that addresses food redistribution through technology.
