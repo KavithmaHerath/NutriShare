@@ -1,4 +1,4 @@
-# 🌱 NutriShare – Food Donation and Redistribution Platform
+# NutriShare – Smart Food Sharing and Donation Management System
 
 <p align="center">
   <img src="./screenshots/homepage.png" alt="NutriShare Application Homepage" width="100%">
@@ -322,8 +322,8 @@ Open the application in your browser to access NutriShare.
 
 ## 🚀 Future Improvements
 
-- 📍 Location-Based Matching: Connect nearby donors, charities, and volunteers through location-based recommendations.
-- 🔔 Real-Time Notifications: Provide instant updates on donation requests, approvals, volunteer assignments, and delivery progress.
+- 📍 Location-Based Matching
+- 🔔 Real-Time Notifications
 
 
 ## 🌍 About the Project
