@@ -1,0 +1,280 @@
+
+/* =========================================
+   REGISTRATION PAGE
+========================================= */
+
+.register-page {
+  padding-block: 42px;
+}
+
+.register-layout {
+  width: min(1200px, 100%);
+  grid-template-columns: 0.82fr 1.18fr;
+  align-items: stretch;
+}
+
+/* Introduction panel */
+
+.register-visual {
+  position: sticky;
+  top: 25px;
+  min-height: 780px;
+  height: 100%;
+}
+
+.register-visual .auth-visual-content h2 {
+  font-size: clamp(38px, 4vw, 49px);
+}
+
+.register-benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  margin-top: 33px;
+}
+
+.register-benefit-list > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.register-benefit-list > div > span {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #d4e3c7;
+}
+
+.register-benefit-list p {
+  margin: 0;
+  color: #e2e9df;
+  font-size: 12px;
+}
+
+/* Registration form panel */
+
+.register-panel {
+  align-items: flex-start;
+  padding: 43px clamp(28px, 4vw, 55px);
+}
+
+.register-panel-inner {
+  width: 100%;
+  max-width: 510px;
+  margin-inline: auto;
+}
+
+.register-panel .auth-heading {
+  margin-bottom: 26px;
+}
+
+.register-panel .auth-heading h1 {
+  font-size: clamp(29px, 3vw, 35px);
+}
+
+/* Form */
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.register-form .auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+/* Account type */
+
+.register-role-select-wrap {
+  position: relative;
+}
+
+.register-role-select-wrap select {
+  width: 100%;
+  min-height: 52px;
+  padding-right: 38px;
+  background-color: #fdfdf9;
+  cursor: pointer;
+}
+
+.register-role-description {
+  margin: 0;
+  color: var(--ns-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Continuous form grid */
+
+.register-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px 14px;
+}
+
+.register-field-full {
+  grid-column: 1 / -1;
+}
+
+/* Conditional organization heading */
+
+.register-conditional-heading {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 5px;
+  padding-top: 18px;
+  border-top: 1px solid var(--ns-line);
+  color: var(--ns-forest);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.register-conditional-heading svg {
+  flex-shrink: 0;
+}
+
+/* Organization verification note */
+
+.verification-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 14px;
+  border: 1px solid #dfe8d8;
+  border-radius: 10px;
+  background: #f3f6ef;
+}
+
+.verification-note svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--ns-forest);
+}
+
+.verification-note p {
+  margin: 0;
+  color: #526b53;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Password */
+
+.auth-field-hint {
+  margin: 0;
+  color: #929c93;
+  font-size: 10px;
+}
+
+.register-form .auth-password-wrap {
+  position: relative;
+}
+
+.register-form .auth-password-wrap input {
+  width: 100%;
+  padding-right: 48px;
+}
+
+.register-form .auth-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 13px;
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--ns-muted);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+/* Submit button */
+
+.register-form .auth-submit {
+  width: 100%;
+  margin-top: 2px;
+}
+
+.register-form .auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Account switch and security */
+
+.register-panel .auth-switch {
+  margin-top: 23px;
+}
+
+.register-panel .auth-security-note {
+  margin-top: 23px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+  .register-page {
+    padding-block: 25px;
+  }
+
+  .register-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .register-visual {
+    display: none;
+  }
+
+  .register-panel {
+    padding: 36px clamp(24px, 7vw, 48px);
+  }
+
+  .register-panel-inner {
+    max-width: 510px;
+  }
+}
+
+@media (max-width: 520px) {
+  .register-page {
+    padding: 12px;
+  }
+
+  .register-panel {
+    padding: 29px 20px;
+  }
+
+  .register-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .register-field-full {
+    grid-column: auto;
+  }
+
+  .register-form {
+    gap: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .register-benefit-list > div > span {
+    transition: none;
+  }
+}

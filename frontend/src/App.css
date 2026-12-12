@@ -1,0 +1,106 @@
+/* NutriShare application structure */
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  overflow-x: clip;
+}
+
+.app-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.route-transition {
+  min-height: 1px;
+}
+
+/* Shared section spacing */
+
+.ns-section {
+  padding-block: 88px;
+}
+
+.ns-section--soft {
+  background: #f1f2eb;
+}
+
+.ns-section-heading {
+  max-width: 680px;
+  margin-bottom: 38px;
+}
+
+.ns-section-heading h2 {
+  margin-top: 14px;
+  color: var(--ns-ink);
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.ns-section-heading p {
+  max-width: 560px;
+  margin-top: 15px;
+  color: var(--ns-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Shared card interaction */
+
+.ns-hover-card {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.ns-hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ns-shadow);
+}
+
+/* Shared form controls */
+
+.ns-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border: 1px solid var(--ns-line);
+  border-radius: var(--ns-radius-sm);
+  background: var(--ns-paper);
+  color: var(--ns-ink);
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.ns-input:focus {
+  border-color: var(--ns-leaf);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(120, 147, 108, 0.13);
+}
+
+.ns-input::placeholder {
+  color: #9aa39b;
+}
+
+@media (max-width: 768px) {
+  .ns-section {
+    padding-block: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ns-hover-card,
+  .ns-input {
+    transition: none;
+  }
+}

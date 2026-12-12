@@ -1,0 +1,389 @@
+/* Styles specific to the donor's incoming request management page. */
+
+.donor-requests-page {
+  width: 100%;
+}
+
+.donor-requests-heading h2 {
+  margin-top: 8px;
+  color: var(--ns-ink);
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.donor-requests-summary {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+  padding: 17px 20px;
+  border: 1px solid #e5ecdf;
+  border-radius: 13px;
+  background: #f8faf4;
+}
+
+.donor-requests-summary-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 12px;
+  background: #e8f1e4;
+  color: #47734e;
+}
+
+.donor-requests-summary span {
+  display: block;
+  color: #748078;
+  font-size: 11px;
+}
+
+.donor-requests-summary strong {
+  display: block;
+  margin-top: 3px;
+  color: #254a32;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.donor-requests-alert {
+  margin-bottom: 16px;
+  padding: 13px 16px;
+  border: 1px solid;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.donor-requests-alert.error {
+  border-color: #efcccc;
+  background: #fff2f1;
+  color: #963d36;
+}
+
+.donor-requests-alert.success {
+  border-color: #cce7d0;
+  background: #f0faf1;
+  color: #2e7040;
+}
+
+.donor-requests-list-panel {
+  padding: 24px;
+  border: 1px solid var(--ns-line);
+  border-radius: var(--ns-radius-lg);
+  background: var(--ns-paper);
+}
+
+.donor-requests-filter-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.donor-requests-filter-row h3 {
+  color: var(--ns-ink);
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+}
+
+.donor-requests-filter-row p {
+  margin-top: 5px;
+  color: #839087;
+  font-size: 11px;
+}
+
+.donor-request-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.donor-request-filters button {
+  padding: 8px 10px;
+  border: 1px solid #e3eae2;
+  border-radius: 20px;
+  background: #fff;
+  color: #69786d;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.donor-request-filters button.active {
+  border-color: #2e7447;
+  background: #2e7447;
+  color: #fff;
+}
+
+.donor-requests-empty {
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  color: #829087;
+  text-align: center;
+  font-size: 12px;
+}
+
+.donor-requests-empty-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 14px;
+  background: #edf4e9;
+  color: #47734e;
+}
+
+.donor-requests-empty h4 {
+  margin-top: 12px;
+  color: #355640;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.donor-requests-empty p {
+  max-width: 370px;
+  margin-top: 6px;
+  line-height: 1.6;
+}
+
+.donor-request-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.donor-request-card {
+  padding: 19px;
+  border: 1px solid #e7eee7;
+  border-radius: 12px;
+  background: #fcfefb;
+}
+
+.donor-request-card-top,
+.donor-request-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.donor-request-organization {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+}
+
+.donor-request-avatar {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f1e4;
+  color: #315d3d;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.donor-request-organization h4 {
+  overflow-wrap: anywhere;
+  color: #294b35;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.donor-request-organization p {
+  margin-top: 4px;
+  color: #829087;
+  font-size: 10px;
+}
+
+.donor-request-status {
+  flex-shrink: 0;
+  padding: 6px 9px;
+  border-radius: 20px;
+  background: #fff4df;
+  color: #946a22;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.donor-request-status.approved {
+  background: #e8f5eb;
+  color: #327346;
+}
+
+.donor-request-status.rejected,
+.donor-request-status.cancelled {
+  background: #fcebea;
+  color: #a2443e;
+}
+
+.donor-request-status.fulfilled {
+  background: #eaf0fb;
+  color: #42638f;
+}
+
+.donor-request-food {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 15px;
+  margin-top: 18px;
+  padding: 15px;
+  border-radius: 9px;
+  background: #f5f8f2;
+}
+
+.donor-request-food span,
+.donor-request-message > span {
+  display: block;
+  color: #8a958c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.donor-request-food strong {
+  display: block;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+  color: #365640;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.donor-request-message {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-left: 3px solid #c8d9c3;
+  background: #fafbf8;
+}
+
+.donor-request-message p {
+  margin-top: 6px;
+  color: #68766c;
+  font-size: 11px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.donor-request-card-bottom {
+  flex-wrap: wrap;
+  margin-top: 15px;
+  padding-top: 14px;
+  border-top: 1px solid #edf1eb;
+}
+
+.donor-request-date {
+  color: #8a958c;
+  font-size: 10px;
+}
+
+.donor-request-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.donor-request-actions button {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.donor-request-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.donor-reject-request-button {
+  border-color: #edcccc !important;
+  background: #fff !important;
+  color: #a3443e !important;
+}
+
+.donor-reject-request-button:hover:not(:disabled) {
+  background: #fff2f1 !important;
+}
+
+.donor-approve-request-button {
+  border-color: #2e7447 !important;
+  background: #2e7447 !important;
+  color: #fff !important;
+}
+
+.donor-approve-request-button:hover:not(:disabled) {
+  background: #235d38 !important;
+}
+
+.donor-approval-note {
+  margin-top: 16px;
+  padding: 13px 15px;
+  border: 1px solid #ead9a8;
+  border-radius: 9px;
+  background: #fff9e9;
+  color: #765a22;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .donor-requests-filter-row {
+    flex-direction: column;
+  }
+
+  .donor-request-food {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .donor-requests-list-panel {
+    padding: 16px;
+  }
+
+  .donor-request-card {
+    padding: 14px;
+  }
+
+  .donor-request-food {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .donor-request-card-top,
+  .donor-request-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .donor-request-actions {
+    width: 100%;
+  }
+
+  .donor-request-actions button {
+    flex: 1;
+  }
+}

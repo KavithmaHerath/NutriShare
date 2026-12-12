@@ -1,0 +1,318 @@
+
+/* =========================================
+   NutriShare - Role-specific Profile Page
+========================================= */
+
+.profile-page {
+  width: 100%;
+  color: var(--ns-ink, #20382b);
+}
+
+/* Page heading */
+
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.profile-heading-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 14px;
+  background: #e6eee2;
+  color: #285b3d;
+}
+
+.profile-heading h2 {
+  margin: 7px 0 0;
+  color: var(--ns-ink, #20382b);
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 29px;
+  font-weight: 400;
+}
+
+.profile-heading > div:last-child > p:last-child {
+  margin-top: 6px;
+  color: var(--ns-muted, #78847b);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Account role banner */
+
+.profile-role-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 19px;
+  padding: 14px 17px;
+  border: 1px solid #e5ece2;
+  border-radius: 12px;
+  background: #f8faf6;
+}
+
+.profile-role-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 11px;
+  background: #e8f0e4;
+  color: #386b48;
+}
+
+.profile-role-banner > div:nth-child(2) {
+  display: grid;
+  gap: 4px;
+}
+
+.profile-role-banner > div:nth-child(2) span {
+  color: #89958b;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+}
+
+.profile-role-banner > div:nth-child(2) strong {
+  color: #34513d;
+  font-size: 12px;
+}
+
+.profile-role-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  color: #39744b;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Feedback messages */
+
+.profile-alert {
+  margin-bottom: 18px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.profile-alert-error {
+  border: 1px solid #f0c7c7;
+  background: #fff0f0;
+  color: #a52b2b;
+}
+
+.profile-alert-success {
+  border: 1px solid #c6e8ce;
+  background: #effaf1;
+  color: #26743d;
+}
+
+/* Main profile form */
+
+.profile-card {
+  padding: 27px;
+  border: 1px solid var(--ns-line, #e5ece5);
+  border-radius: var(--ns-radius-lg, 16px);
+  background: var(--ns-paper, #fff);
+  box-shadow: 0 5px 18px rgba(32, 53, 43, 0.025);
+}
+
+.profile-section-heading {
+  margin-bottom: 21px;
+}
+
+.profile-section-heading h3 {
+  margin: 0;
+  color: #244a32;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.profile-section-heading p {
+  margin-top: 6px;
+  color: #819087;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.profile-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.profile-section-title svg {
+  color: #66866b;
+}
+
+/* Form layout */
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.profile-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-field-full {
+  grid-column: 1 / -1;
+}
+
+.profile-field label {
+  color: #405449;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.profile-field input {
+  width: 100%;
+  min-height: 43px;
+  padding: 11px 13px;
+  border: 1px solid #dce6dd;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #254333;
+  font-family: inherit;
+  font-size: 12px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.profile-field input::placeholder {
+  color: #a1aaa3;
+}
+
+.profile-field input:focus {
+  border-color: #39955e;
+  box-shadow: 0 0 0 3px #39955e18;
+}
+
+.profile-field input[readonly] {
+  border-color: #e3e8e1;
+  background: #f5f7f3;
+  color: #748078;
+  cursor: not-allowed;
+}
+
+.profile-field small {
+  color: #879188;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Divider between personal and organization sections */
+
+.profile-section-divider {
+  height: 1px;
+  margin: 27px 0;
+  background: #edf0e8;
+}
+
+/* Form footer */
+
+.profile-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 27px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0e8;
+}
+
+.profile-form-footer p {
+  color: #819087;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.profile-save-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: #287b49;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.profile-save-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #1e6038;
+}
+
+.profile-save-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Responsive layout */
+
+@media (max-width: 650px) {
+  .profile-heading h2 {
+    font-size: 25px;
+  }
+
+  .profile-card {
+    padding: 20px 16px;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .profile-field-full {
+    grid-column: auto;
+  }
+
+  .profile-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .profile-save-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .profile-role-banner {
+    align-items: flex-start;
+  }
+
+  .profile-role-status {
+    font-size: 9px;
+  }
+}
+
+/* Respect reduced-motion preferences. */
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-field input,
+  .profile-save-button {
+    transition: none;
+  }
+}

@@ -1,0 +1,273 @@
+
+/* =====================================
+   NutriShare — Professional Site Footer
+===================================== */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  margin-top: 90px;
+  background: #1c3c2d;
+  color: #f6f4eb;
+}
+
+/* Subtle top accent */
+
+.site-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(196, 215, 180, 0.55),
+    transparent
+  );
+}
+
+/* Main layout */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 80px;
+  padding-block: 68px 58px;
+}
+
+/* Brand */
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+}
+
+.footer-brand .site-brand-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 12px;
+  background: #e9eee2;
+  color: #234b38;
+  transition:
+    transform 250ms ease,
+    border-radius 250ms ease;
+}
+
+.footer-brand:hover .site-brand-mark {
+  transform: rotate(-8deg);
+  border-radius: 50%;
+}
+
+.footer-brand .site-brand-word {
+  color: #fff;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.footer-brand .site-brand-word span {
+  color: #b6c9a7;
+}
+
+.footer-description {
+  max-width: 390px;
+  margin: 23px 0 0;
+  color: #c2cec3;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.footer-purpose {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 25px;
+  color: #aebfae;
+  font-size: 11px;
+  letter-spacing: 0.025em;
+}
+
+.footer-purpose-line {
+  width: 27px;
+  height: 1px;
+  background: #a9bf9f;
+}
+
+/* Navigation columns */
+
+.footer-navigation {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding-top: 7px;
+}
+
+.footer-link-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.footer-link-group h3 {
+  margin: 0 0 8px;
+  color: #a9bf9f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.footer-link-group a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #e2e9e0;
+  font-size: 13px;
+  text-decoration: none;
+  transition:
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.footer-link-group a::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  left: 0;
+  height: 1px;
+  background: #b6c9a7;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 200ms ease;
+}
+
+.footer-link-group a:hover {
+  color: #c9d9b9;
+  transform: translateX(3px);
+}
+
+.footer-link-group a:hover::after {
+  transform: scaleX(1);
+}
+
+.footer-link-group a svg {
+  transition: transform 180ms ease;
+}
+
+.footer-link-group a:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* Bottom section */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  min-height: 65px;
+  padding-block: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  color: #aebcaf;
+  font-size: 11px;
+}
+
+.footer-bottom-message {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-bottom-message svg {
+  color: #b6c9a7;
+}
+
+/* Entrance animation */
+
+@keyframes footerReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-brand-column {
+  animation: footerReveal 600ms ease both;
+}
+
+.footer-navigation {
+  animation: footerReveal 700ms ease both;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+
+  .footer-navigation {
+    gap: 25px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .site-footer {
+    margin-top: 60px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    padding-block: 45px 38px;
+  }
+
+  .footer-description {
+    max-width: 100%;
+  }
+
+  .footer-navigation {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    padding-block: 19px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-brand-column,
+  .footer-navigation {
+    animation: none;
+  }
+
+  .footer-brand .site-brand-mark,
+  .footer-link-group a,
+  .footer-link-group a::after,
+  .footer-link-group a svg {
+    transition: none;
+  }
+}
