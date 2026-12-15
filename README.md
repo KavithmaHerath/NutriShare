@@ -168,5 +168,5 @@ NutriShare – Smart Food Sharing and Donation Management System
 ---
 
 <p align="center">
-  <strong>🌱 NutriShare – Share Food, Reduce Waste, Support Communities.</strong>
+  <strong> NutriShare – Share Food, Reduce Waste, Support Communities.</strong>
 </p>
