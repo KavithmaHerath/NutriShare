@@ -24,25 +24,14 @@ NutriShare provides role-based functionality for donors, charities, volunteers, 
 
 The system integrates a React frontend, Node.js and Express.js backend, MySQL database, and JWT-based authentication to provide a complete full-stack application.
 
-## ✨ Key Features
+## ✨ Features
 
-### 🍱 Food Donation Management
-
-### 🔍 Food Discovery
-
-### 🤝 Donation Request Management
-
-### 🚚 Volunteer Delivery Management
-
-### 👥 Role-Based User Management
-
-### 📊 Administrator Dashboard
-
-### 🔐 Authentication and Security
-
-### 🔔 Notification Management
-
-### 👤 User Profile Management
+- 🍱 **Food Donation Management** – Create, publish, update, and manage food donations with food categories, quantities, expiry dates, and pickup locations.
+- 🔍 **Food Discovery & Donation Requests** – Browse available food donations, submit requests, specify required quantities, and manage request approvals or rejections.
+- 🚚 **Volunteer & Delivery Management** – Assign volunteers to approved donations, manage delivery assignments, and track delivery progress and completion.
+- 🔐 **Authentication & Role-Based Dashboards** – Register, log in, manage profiles, and access role-based dashboards for donors, charities, volunteers, community members, and administrators.
+- 🔔 **Notifications & Status Tracking** – Receive updates about donation requests, approvals, rejections, volunteer assignments, and delivery progress.
+- 📊 **Admin Dashboard & Management** – Manage users, donations, donation requests, deliveries, account statuses, and overall platform activities.
 
 ---
 
@@ -50,7 +39,7 @@ The system integrates a React frontend, Node.js and Express.js backend, MySQL da
 
 | Category | Technologies |
 |:---|:---|
-| 🎨 **Frontend** | React.js, JavaScript, HTML5, CSS3 |
+| 🎨 **Frontend** | React.js |
 | ⚙️ **Backend** | Node.js, Express.js |
 | 🗄️ **Database** | MySQL |
 | 🔐 **Authentication** | JSON Web Token (JWT), bcryptjs |
@@ -88,8 +77,6 @@ NutriShare follows a three-tier client-server architecture consisting of a front
 
 The React frontend communicates with the Express backend through REST APIs. The backend handles authentication, user management, donation operations, donation requests, delivery coordination, and administrative functions.
 
-Sequelize is used as the ORM to interact with the MySQL database and manage application data.
-
 ## 👥 User Roles
 
 | User Role | Main Responsibilities |
@@ -107,44 +94,11 @@ NutriShare/
 │
 ├── backend/
 │   ├── config/
-│   │   ├── database.js
-│   │   └── db.js
-│   │
 │   ├── controllers/
-│   │   ├── adminController.js
-│   │   ├── authController.js
-│   │   ├── deliveryController.js
-│   │   ├── donationController.js
-│   │   └── donationRequestController.js
-│   │
 │   ├── middleware/
-│   │   └── authMiddleware.js
-│   │
 │   ├── models/
-│   │   ├── Delivery.js
-│   │   ├── Donation.js
-│   │   ├── DonationRequest.js
-│   │   ├── Notification.js
-│   │   ├── User.js
-│   │   └── index.js
-│   │
 │   ├── routes/
-│   │   ├── adminRoutes.js
-│   │   ├── authRoutes.js
-│   │   ├── deliveryRoutes.js
-│   │   ├── donationRequestRoutes.js
-│   │   └── donationRoutes.js
-│   │
-│   ├── scripts/
-│   │   ├── createAdmin.js
-│   │   ├── testModels.js
-│   │   └── testMysql.js
-│   │
 │   ├── utils/
-│   │   └── generateToken.js
-│   │
-│   ├── .env.example
-│   ├── .gitignore
 │   ├── app.js
 │   ├── server.js
 │   └── package.json
@@ -152,24 +106,15 @@ NutriShare/
 ├── frontend/
 │   ├── public/
 │   ├── src/
-│   │   ├── assets/
 │   │   ├── components/
-│   │   ├── context/
 │   │   ├── pages/
-│   │   │   └── dashboards/
 │   │   ├── services/
 │   │   ├── styles/
-│   │   ├── utils/
 │   │   ├── App.jsx
 │   │   └── main.jsx
-│   │
-│   ├── package.json
-│   ├── package-lock.json
-│   └── vite.config.js
+│   └── package.json
 │
 ├── screenshots/
-│   └── homepage.png
-│
 ├── .gitignore
 └── README.md
 ```
@@ -200,133 +145,19 @@ NutriShare organizes the food-sharing process through the following workflow:
 6. **Delivery Coordination:** Volunteers manage their assigned deliveries and update their progress.
 7. **Completion:** Delivery records are updated when the handover is completed.
 
-## ⚙️ Installation and Execution
-
-### Prerequisites
-
-Ensure the following software is installed:
-
-- Node.js
-- npm
-- MySQL Server
-- Git
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd NutriShare
-```
-
-### 3. Configure the Backend
-
-Navigate to the backend directory:
-
-```bash
-cd backend
-```
-
-Install backend dependencies:
-
-```bash
-npm install
-```
-
-Create a `.env` file inside the `backend` directory using `.env.example` as a reference.
-
-Configure the required environment variables:
-
-```env
-PORT=5000
-NODE_ENV=development
-CLIENT_URL=http://localhost:5173
-
-DB_HOST=localhost
-DB_PORT=3306
-DB_NAME=nutrishare
-DB_USER=your_mysql_username
-DB_PASSWORD=your_mysql_password
-
-JWT_SECRET=your_jwt_secret
-JWT_EXPIRES_IN=1d
-```
-
-Make sure the MySQL server is running and the configured database credentials are correct.
-
-### 4. Start the Backend Server
-
-From the `backend` directory, run:
-
-```bash
-npm run dev
-```
-
-The backend server will run at:
-
-```text
-http://localhost:5000
-```
-
-API base URL:
-
-```text
-http://localhost:5000/api
-```
-
-### 5. Configure the Frontend
-
-Open a separate terminal and navigate to the frontend directory:
-
-```bash
-cd NutriShare/frontend
-```
-
-Install frontend dependencies:
-
-```bash
-npm install
-```
-
-### 6. Start the Frontend Application
-
-Run:
-
-```bash
-npm run dev
-```
-
-The frontend development server will be available at:
-
-```text
-http://localhost:5173
-```
-
-Open the application in your browser to access NutriShare.
-
----
-
 ## 🎯 Project Objectives
 
-- Provide a centralized platform for food donation and redistribution.
-- Connect food donors with charities and communities.
-- Make surplus food discovery and requesting more accessible.
-- Improve coordination between donors, charities, and volunteers.
-- Organize donation requests and delivery operations.
-- Support transparent management through role-based dashboards.
-- Contribute towards reducing food waste and supporting communities.
+- Develop a centralized platform to streamline food donation and redistribution.
+- Connect food donors, charities, volunteers, and communities through an integrated system.
+- Minimize food waste by making surplus food more accessible to organizations and people in need.
+- Simplify donation discovery, request processing, and approval management.
+- Enhance coordination and transparency throughout food collection and delivery operations.
+- Provide secure, role-based access and dedicated dashboards for efficient platform management.
+- Promote sustainable food-sharing practices while strengthening community support and social responsibility.
 
 ## 🌍 About the Project
 
-NutriShare demonstrates the development of a full-stack web application that addresses food redistribution through technology.
-
-By integrating user authentication, role-based access control, food donation management, donation requests, volunteer delivery coordination, and administrative operations, the platform provides a structured approach to connecting surplus food with people and organizations in need.
-
-The project combines modern frontend development, backend API design, relational database management, and secure authentication into a unified food-sharing platform.
+NutriShare is a technology-driven solution designed to address food waste and improve food accessibility through an organized digital donation ecosystem, bringing together donors, charities, volunteers, and communities while promoting efficient resource distribution, transparent coordination, and sustainable social impact.
 
 ## 👩‍💻 Author
 
@@ -337,5 +168,5 @@ NutriShare – Smart Food Sharing and Donation Management System
 ---
 
 <p align="center">
-  <strong>🌱 NutriShare – Share Food, Reduce Waste, Make a Difference.</strong>
+  <strong>🌱 NutriShare – Share Food, Reduce Waste, Support Communities.</strong>
 </p>
