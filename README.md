@@ -1,4 +1,4 @@
-# NutriShare – Smart Food Sharing and Donation Management System
+## NutriShare – Smart Food Sharing and Donation Management System
 
 <p align="center">
   <img src="./screenshots/homepage.png" alt="NutriShare Application Homepage" width="100%">
