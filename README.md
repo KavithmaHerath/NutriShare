@@ -1,4 +1,4 @@
-## NutriShare – Smart Food Sharing and Donation Management System
+## NutriShare – An Intelligent Food Redistribution and Donation Management Platform
 
 <p align="center">
   <img src="./screenshots/homepage.png" alt="NutriShare Application Homepage" width="100%">
