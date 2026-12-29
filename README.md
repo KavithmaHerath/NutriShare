@@ -1,7 +1,7 @@
-## NutriShare – An Intelligent Food Redistribution and Donation Management Platform
+## NutriShare - Public Smart Food Sharing and Donation Management System
 
 <p align="center">
-  <img src="./screenshots/homepage.png" alt="NutriShare Application Homepage" width="100%">
+  <img src="./screenshots/home.png" alt="NutriShare Application Homepage" width="100%">
 </p>
 
 <p align="center">
@@ -163,8 +163,7 @@ NutriShare is a technology-driven solution designed to address food waste and im
 
 Kavithma Herath
 
-NutriShare – Smart Food Sharing and Donation Management System
-
+**NutriShare - Public Smart Food Sharing and Donation Management System**
 ---
 
 <p align="center">
